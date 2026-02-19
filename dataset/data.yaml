@@ -1,0 +1,13 @@
+train: d:/Cow_Behavior_Tracking/dataset/train/images
+val: d:/Cow_Behavior_Tracking/dataset/valid/images
+test: d:/Cow_Behavior_Tracking/dataset/test/images
+
+nc: 4
+names: ['Drinking', 'Eating', 'Sitting', 'Standing']
+
+roboflow:
+  workspace: cow-detection-identifier
+  project: cow-behavior-tracking
+  version: 6
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/cow-detection-identifier/cow-behavior-tracking/dataset/6
