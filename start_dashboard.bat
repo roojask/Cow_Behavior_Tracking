@@ -1,0 +1,3 @@
+@echo off
+echo Starting Dashboard...
+venv\Scripts\streamlit run app.py
